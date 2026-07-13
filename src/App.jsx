@@ -797,8 +797,8 @@ export default function App() {
                 <i className="fas fa-arrow-right"></i>
               </a>
               <a 
-                href="/Nandini_Mungah_CV.pdf" 
-                download="Nandini_Mungah_CV.pdf"
+                href="/Nandini_Mungah.pdf" 
+                download="Nandini_Mungah.pdf"
                 onClick={downloadCV}
                 className={`btn btn-secondary ${cvDownloading ? 'btn-download-success' : ''}`}
                 onMouseMove={handleMagneticMove}
@@ -1227,8 +1227,8 @@ export default function App() {
             <div className="contact-footer-download">
               <p>Looking for a printed overview? Grab my updated CV sheet:</p>
               <a 
-                href="/Nandini_Mungah_CV.pdf" 
-                download="Nandini_Mungah_CV.pdf" 
+                href="/Nandini_Mungah.pdf" 
+                download="Nandini_Mungah.pdf" 
                 onClick={downloadCV}
                 className={`btn btn-primary ${cvDownloading ? 'btn-download-success' : ''}`}
               >

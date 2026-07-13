@@ -42,15 +42,11 @@ This project is built as a lightweight, fast-loading, static website using moder
 ```text
 Nandini-Portfolio/
 ├── public/                       # Static files copied to build output
-│   ├── Nandini_Mungah_CV.pdf     # The downloadable CV document
-│   ├── favicon.svg               # Tab favicon design
-│   └── images/                   # Local image files
+│   └── Nandini_Mungah.pdf        # The downloadable CV document
 ├── src/                          # Application source code
-│   ├── assets/                   # Bundled assets (fonts, images)
 │   ├── App.jsx                   # Main React code (data sources, hooks, components)
 │   ├── index.css                 # Main stylesheet (custom CSS variables, themes, grids)
-│   ├── main.jsx                  # React DOM mounting entry point
-│   └── App.css                   # Component-specific styles (reserved)
+│   └── main.jsx                  # React DOM mounting entry point
 ├── index.html                    # Root HTML document and metadata
 ├── vite.config.js                # Vite development configuration
 ├── package.json                  # Dependencies and build script commands
